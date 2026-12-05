@@ -1,52 +1,109 @@
-# MacLink
+<p align="center">
+  <img src="images/icon.png" width="112" alt="MacLink icon">
+</p>
 
-Send files and clipboard text between your Mac and your Android phone over your own Wi-Fi.
-No cloud, no account, nothing uploaded: the two devices talk directly, encrypted, on your local network.
+<h1 align="center">MacLink</h1>
 
-- **Files, both ways.** Drop files on the Mac's menu, or share them from any Android app. Big files resume if Wi-Fi drops.
-- **Copy on the Mac, paste on the phone.** Text you copy on the Mac lands on the phone's clipboard.
-- **Text from the phone.** Select text, tap Share, then MacLink. Android doesn't let apps read the clipboard in the background, so this step is manual.
-- **History.** Recent transfers with their speed; pin text you want to keep.
+<p align="center">
+  <b>Quick sharing between your Mac and your Android phone.</b><br>
+  Files and clipboard text, straight across your own Wi-Fi. No cloud, no account, no cables.
+</p>
 
-Password managers' copies are never sent.
+<p align="center">
+  <a href="https://github.com/00bibash/MacLink/releases/latest"><img src="https://img.shields.io/github/v/release/00bibash/MacLink?label=download&color=2F6F6A" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-13%2B-1C2B33" alt="macOS 13 or later">
+  <img src="https://img.shields.io/badge/Android-8%2B-1C2B33" alt="Android 8 or later">
+  <img src="https://img.shields.io/github/downloads/00bibash/MacLink/total?color=2F6F6A" alt="Downloads">
+</p>
+
+<p align="center">
+  <img src="images/mac-menu.png" width="300" alt="MacLink in the Mac menu bar, sending a file to the phone">
+  &nbsp;&nbsp;
+  <img src="images/android-home.png" width="250" alt="MacLink on Android, connected to a MacBook Air">
+</p>
+
+## What it does
+
+| | |
+|---|---|
+| **Send files both ways** | Drop files on the Mac's menu-bar icon, or share them from any Android app. Photos, videos, PDFs, anything. Big files resume if Wi-Fi drops. |
+| **Copy on the Mac, paste on the phone** | Text you copy on the Mac lands on the phone's clipboard automatically. Turn it off with one switch. |
+| **Send text from the phone** | Select text in any app, tap **Share**, then **MacLink**. It's on the Mac's clipboard right away. |
+| **Transfer history** | See what came and went, with size and speed. Tap to open a file or copy text again. |
+| **Pin text** | Pin a copied link or note to keep it in history. Everything else is cleared when you choose. |
+| **Finds each other** | Pair once. After that, the two connect by themselves whenever they're on the same Wi-Fi. |
+| **Notifications** | Get told when files arrive, with a button to show them. |
+| **Light and dark** | The Android app follows your phone's theme. |
+
+<p align="center">
+  <img src="images/android-dark.png" width="250" alt="MacLink on Android in dark mode">
+</p>
+
+## Private by design
+
+- **Your network only.** The Mac and phone talk directly. MacLink has no servers and nothing is uploaded.
+- **Encrypted.** Every connection uses TLS, and each device only talks to the one it was paired with.
+- **Password managers respected.** Passwords copied from a password manager are never sent to the phone.
+- **Clipboard stays in memory.** Copied text in history isn't written to disk unless you pin it.
+- **One small check a day.** Each app asks this page whether a newer version is out. Nothing about you or your files is sent.
 
 ## Download
 
-Get the latest `MacLink-<version>.apk` and `MacLink-<version>.dmg` from [Releases](https://github.com/00bibash/MacLink/releases/latest).
-`SHA256SUMS.txt` lists their checksums.
+Get the latest files from **[Releases](https://github.com/00bibash/MacLink/releases/latest)**:
 
-Needs Android 8 or later, and macOS 13 (Ventura) or later on Apple Silicon or Intel.
+| Device | File | Needs |
+|---|---|---|
+| Android phone | `MacLink-<version>.apk` | Android 8 or later |
+| Mac | `MacLink-<version>.dmg` | macOS 13 (Ventura) or later, Apple Silicon or Intel |
 
-## Install on Android
+`SHA256SUMS.txt` lists the checksums if you want to check the downloads.
+
+## Set up in three steps
+
+### 1. Install on the Mac
+
+1. Open the `.dmg` and drag **MacLink** to **Applications**.
+2. Open MacLink from Applications. macOS says it can't check the app, because it isn't notarized by Apple yet.
+3. Open **System Settings › Privacy & Security**, scroll down, choose **Open Anyway** next to MacLink, then confirm.
+4. When asked, allow MacLink to find devices on your local network.
+
+MacLink lives in the menu bar. Click its icon to open it; click again or press Esc to close it.
+
+### 2. Install on Android
 
 1. Open the `.apk` on the phone.
 2. If Android asks, allow your browser or file manager to install unknown apps, then tap **Install**.
 3. Open MacLink and allow notifications, so it can tell you when files arrive.
 4. When asked, let MacLink run in the background. It keeps the connection to your Mac open.
 
-## Install on the Mac
+### 3. Pair
 
-1. Open the `.dmg` and drag **MacLink** to **Applications**.
-2. Open MacLink from Applications. macOS says it can't check the app, because it isn't notarized by Apple yet.
-3. Open **System Settings › Privacy & Security**, scroll down and choose **Open Anyway** next to MacLink, then confirm.
-4. When asked, allow MacLink to find devices on your local network.
-
-MacLink lives in the menu bar. Click its icon to open it; click again or press Esc to close it.
-
-## Pair
+<p align="center">
+  <img src="images/mac-pair.png" width="560" alt="The Mac's pairing window with a QR code">
+</p>
 
 1. On the Mac, open MacLink and choose **Pair a phone**. A QR code appears.
 2. On the phone, tap **Pair with a Mac** and point the camera at the code.
 
-Pairing happens once. After that the two find each other whenever they're on the same Wi-Fi.
+That's it. Pairing happens once.
 
-## Privacy
+## Everyday use
 
-- Everything stays on your local network. MacLink has no servers.
-- Connections are encrypted (TLS), and each device only talks to the one it paired with.
-- Clipboard text in history stays in memory unless you pin it.
-- Once a day each app asks this page whether a newer version is out. Nothing about you or your files is sent.
+- **Mac to phone:** drag files onto the open MacLink menu, or click **choose files**. Files land in `Downloads/MacLink` on the phone.
+- **Phone to Mac:** in any app, tap **Share › MacLink**. Files land in `Downloads/MacLink` on the Mac.
+- **Clipboard to the phone:** just copy on the Mac.
+- **Clipboard to the Mac:** select text, tap **Share › MacLink**. Android doesn't let apps read the clipboard in the background, so this step is manual.
 
 ## Updates
 
 When a new version is out, MacLink shows "MacLink x.y.z is available" with a Download link. Install it over the old one; your pairing and history stay.
+
+## Questions
+
+**Does it work without Wi-Fi?** No. Both devices need to be on the same network.
+
+**Does it work over the internet?** No, by design. Nothing leaves your local network.
+
+**Why isn't it on the Play Store or Mac App Store?** MacLink is distributed only here, on GitHub Releases.
+
+**Found a problem?** [Open an issue](https://github.com/00bibash/MacLink/issues).
