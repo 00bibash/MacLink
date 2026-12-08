@@ -10,9 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/00bibash/MacLink/releases/latest"><img src="https://img.shields.io/github/v/release/00bibash/MacLink?label=download&color=2F6F6A" alt="Latest release"></a>
+  <a href="https://github.com/00bibash/MacLink/releases/latest"><img src="https://img.shields.io/badge/Download_for_Mac-.dmg-2F6F6A?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/00bibash/MacLink/releases/latest"><img src="https://img.shields.io/badge/Download_for_Android-.apk-2F6F6A?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" height="44"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/macOS-13%2B-1C2B33" alt="macOS 13 or later">
   <img src="https://img.shields.io/badge/Android-8%2B-1C2B33" alt="Android 8 or later">
+  <img src="https://img.shields.io/badge/price-free-1C2B33" alt="Free">
   <img src="https://img.shields.io/github/downloads/00bibash/MacLink/total?color=2F6F6A" alt="Downloads">
 </p>
 
@@ -29,6 +35,7 @@
 | **Send files both ways** | Drop files on the Mac's menu-bar icon, or share them from any Android app. Photos, videos, PDFs, anything. Big files resume if Wi-Fi drops. |
 | **Copy on the Mac, paste on the phone** | Text you copy on the Mac lands on the phone's clipboard automatically. Turn it off with one switch. |
 | **Send text from the phone** | Select text in any app, tap **Share**, then **MacLink**. It's on the Mac's clipboard right away. |
+| **Images ready to paste** | Photos and screenshots you send land on the other device's clipboard too, so you can paste them straight away. |
 | **Transfer history** | See what came and went, with size and speed. Tap to open a file or copy text again. |
 | **Pin text** | Pin a copied link or note to keep it in history. Everything else is cleared when you choose. |
 | **Finds each other** | Pair once. After that, the two connect by themselves whenever they're on the same Wi-Fi. |
@@ -36,8 +43,11 @@
 | **Light and dark** | The Android app follows your phone's theme. |
 
 <p align="center">
+  <img src="images/android-share.png" width="250" alt="Sharing selected text from Android to the Mac">
+  &nbsp;&nbsp;
   <img src="images/android-dark.png" width="250" alt="MacLink on Android in dark mode">
 </p>
+<p align="center"><sub>Share text from any app in one tap &nbsp;·&nbsp; Dark mode follows your phone</sub></p>
 
 ## Private by design
 
@@ -49,7 +59,11 @@
 
 ## Download
 
-Get the latest files from **[Releases](https://github.com/00bibash/MacLink/releases/latest)**:
+<p>
+  <a href="https://github.com/00bibash/MacLink/releases/latest"><img src="https://img.shields.io/badge/Get_the_latest_release-2F6F6A?style=for-the-badge&logo=github&logoColor=white" alt="Get the latest release" height="36"></a>
+</p>
+
+Open the latest release and download the file for your device from **Assets**:
 
 | Device | File | Needs |
 |---|---|---|
