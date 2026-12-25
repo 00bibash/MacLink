@@ -32,7 +32,7 @@
 
 | | |
 |---|---|
-| **Send files both ways** | Drop files on the Mac's menu-bar icon, or share them from any Android app. Photos, videos, PDFs, anything. Big files resume if Wi-Fi drops. |
+| **Send files both ways** | Drop files on the open MacLink menu on the Mac, or share them from any Android app. Photos, videos, PDFs, anything. Big files resume if Wi-Fi drops. |
 | **Copy on the Mac, paste on the phone** | Text you copy on the Mac lands on the phone's clipboard automatically. Turn it off with one switch. |
 | **Send text from the phone** | Select text in any app, tap **Share**, then **MacLink**. It's on the Mac's clipboard right away. |
 | **Images ready to paste** | Photos and screenshots you send land on the other device's clipboard too, so you can paste them straight away. |
