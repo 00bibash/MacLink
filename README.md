@@ -39,7 +39,7 @@
 | **Transfer history** | See what came and went, with size and speed. Tap to open a file or copy text again. |
 | **Pin text** | Pin a copied link or note to keep it in history. Everything else is cleared when you choose. |
 | **Finds each other** | Pair once. After that, the two connect by themselves whenever they're on the same Wi-Fi. |
-| **Notifications** | Get told when files arrive, with a button to show them. |
+| **Notifications** | Get told when files arrive, with a button to show them. The Mac also tells you when text from the phone is ready to paste. |
 | **Light and dark** | The Android app follows your phone's theme. |
 
 <p align="center">
